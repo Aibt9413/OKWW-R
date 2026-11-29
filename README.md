@@ -4,7 +4,7 @@
 
 > 本项目最初用于测试 AI 代码生成的质量。
 > 在 OKWW-R 的自动化框架基础上，改造了启动器界面，并增加了版权保护与发布相关能力：模型 DPAPI 不落盘加密、Rust SHA256 校验壳、进程名中性化、静态混淆、单 exe SFX 封装、管理员权限与纯英文路径校验、系统 Python 缺失提示。集成了[IMAO](https://github.com/kahvia-d/IMAO)地图叠加层功能。
-> 保留 SonicCore 品牌，清空了上游工坊 / GitHub submodule URL，日志名中性化。
+>清空了上游工坊 / GitHub submodule（工坊更新相关功能） URL，日志名中性化。
 
 #注意：非 ok-wuthering-waves 官方版本，也不保证更新。
 #精力有限，同时不是专业开发人员，不保证更新。
